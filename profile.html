@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Teras Coffee</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="profile-header">
+            <h1>My Profile</h1>
+            
+            <div class="profile-info">
+                <div class="profile-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="profile-details">
+                    <h2 id="profileName">Coffee Lover</h2>
+                    <p id="profileEmail">user@example.com</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="profile-section">
+                <a href="orders.html" class="profile-option">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>My Orders</span>
+                </a>
+                
+                <a href="favorites.html" class="profile-option">
+                    <i class="fas fa-heart"></i>
+                    <span>Favorites</span>
+                </a>
+                
+                <a href="payment-methods.html" class="profile-option">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Payment Methods</span>
+                </a>
+            </div>
+            
+            <div class="profile-section">
+                <a href="notifications.html" class="profile-option">
+                    <i class="fas fa-bell"></i>
+                    <span>Notifications</span>
+                </a>
+                
+                <a href="settings.html" class="profile-option">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+                
+                <a href="help.html" class="profile-option">
+                    <i class="fas fa-question-circle"></i>
+                    <span>Help & Support</span>
+                </a>
+            </div>
+            
+            <button id="logoutBtn" class="primary-btn">Logout</button>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="cart.html" class="nav-item" id="cartNavItem">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Cart</span>
+                <span class="badge" id="cartBadge" style="display: none;">0</span>
+            </a>
+            <a href="favorites.html" class="nav-item">
+                <i class="fas fa-heart"></i>
+                <span>Favorites</span>
+            </a>
+            <a href="profile.html" class="nav-item active">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

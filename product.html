@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Teras Coffee</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Product Image -->
+        <div class="product-image-container" id="productImageContainer">
+            <div class="product-image-actions">
+                <a href="index.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                <button class="favorite-btn" id="favoriteBtn">
+                    <i class="far fa-heart"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Details -->
+        <main class="product-details">
+            <h1 id="productName"></h1>
+            <p id="productSubtitle" class="product-subtitle"></p>
+            
+            <p id="productDescription" class="product-description"></p>
+            
+            <div class="price-quantity">
+                <span id="productPrice" class="product-price"></span>
+                
+                <div class="quantity-control">
+                    <button id="decreaseBtn" class="quantity-btn">
+                        <i class="fas fa-minus"></i>
+                    </button>
+                    <span id="quantityValue">1</span>
+                    <button id="increaseBtn" class="quantity-btn">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Size -->
+            <div class="option-section">
+                <p>Size</p>
+                <div class="option-buttons" id="sizeOptions">
+                    <button class="option-btn" data-size="S">S</button>
+                    <button class="option-btn active" data-size="M">M</button>
+                    <button class="option-btn" data-size="L">L</button>
+                </div>
+            </div>
+            
+            <!-- Temperature -->
+            <div class="option-section">
+                <p>Temperature</p>
+                <div class="option-buttons" id="tempOptions">
+                    <button class="option-btn active" data-temp="Hot">Hot</button>
+                    <button class="option-btn" data-temp="Ice">Ice</button>
+                </div>
+            </div>
+            
+            <!-- Sugar -->
+            <div class="option-section">
+                <div class="option-header">
+                    <p>Sugar</p>
+                    <p id="sugarValue">20%</p>
+                </div>
+                <div class="slider-container">
+                    <input type="range" min="0" max="100" value="20" step="5" id="sugarSlider" class="slider">
+                </div>
+            </div>
+            
+            <!-- Milk -->
+            <div class="option-section">
+                <p>Milk</p>
+                <div class="option-buttons" id="milkOptions">
+                    <button class="option-btn active" data-milk="Oat milk">Oat milk</button>
+                    <button class="option-btn" data-milk="Soy milk">Soy milk</button>
+                    <button class="option-btn" data-milk="Almond">Almond</button>
+                </div>
+            </div>
+            
+            <!-- Add to Cart Button -->
+            <button id="addToCartBtn" class="primary-btn">Add to Cart - $0.00</button>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="cart.html" class="nav-item" id="cartNavItem">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Cart</span>
+                <span class="badge" id="cartBadge" style="display: none;">0</span>
+            </a>
+            <a href="favorites.html" class="nav-item">
+                <i class="fas fa-heart"></i>
+                <span>Favorites</span>
+            </a>
+            <a href="login.html" class="nav-item" id="profileNavItem">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </nav>
+
+        <!-- Toast Notification -->
+        <div id="toast" class="toast">
+            <div class="toast-content">
+                <p id="toastMessage"></p>
+                <a href="cart.html" class="toast-action">View Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/product-detail.js"></script>
+</body>
+</html>
